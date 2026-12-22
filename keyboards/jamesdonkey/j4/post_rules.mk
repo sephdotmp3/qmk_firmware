@@ -1,2 +1,2 @@
-include keyboards/jamesdonkey/common/wireless/wireless.mk
+# include keyboards/jamesdonkey/common/wireless/wireless.mk
 
