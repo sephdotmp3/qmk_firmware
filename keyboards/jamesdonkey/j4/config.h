@@ -15,6 +15,8 @@
  */
 
 #pragma once
+
+#include "eeconfig_kb.h"
 /* Encoder Configuration */
 
 /* I2C Driver Configuration */

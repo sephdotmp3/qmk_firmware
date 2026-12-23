@@ -15,8 +15,8 @@
  */
 
 #include "quantum.h"
-#include "task.h"
-#include "common.h"
+#include "keychron_task.h"
+#include "keychron_common.h"
 #ifdef FACTORY_TEST_ENABLE
 #    include "factory_test.h"
 #endif
@@ -24,7 +24,7 @@
 #    include "lkbt51.h"
 #    include "wireless.h"
 #    include "transport.h"
-#    include "wireless_common.h"
+#    include "keychron_wireless_common.h"
 #    include "battery.h"
 #endif
 
@@ -57,7 +57,7 @@ void keyboard_post_init_kb(void) {
     keyboard_post_init_user();
 }
 
-bool task_kb(void) {
+void keychron_task_kb(void) {
     if (power_on_indicator_timer) {
         if (timer_elapsed32(power_on_indicator_timer) > POWER_ON_LED_DURATION) {
             power_on_indicator_timer = 0;
@@ -90,7 +90,6 @@ bool task_kb(void) {
 #endif
         }
     }
-    return true;
 }
 
 #ifdef LK_WIRELESS_ENABLE
