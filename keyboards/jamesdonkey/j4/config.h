@@ -37,8 +37,8 @@
 #    define BT_MODE_SELECT_PIN B15
 
 #    define LKBT51_RESET_PIN C4
-#    define LKBT51_INT_INPUT_PIN B1
-#    define BLUETOOTH_INT_OUTPUT_PIN A4
+#    define WIRELESS_TO_MCU_INT_PIN B1
+#    define MCU_TO_WIRELESS_INT_PIN A4
 
 #    define USB_POWER_SENSE_PIN B0
 #    define USB_POWER_CONNECTED_LEVEL 0
@@ -64,7 +64,7 @@
 #    if defined(RGB_MATRIX_ENABLE)
 
 
-#        define BT_INDICATION_LED_LIST \
+#        define BT_INDCATION_LED_MATRIX_LIST \
             { 17, 18, 19 }
 
 #        define BAT_LEVEL_LED_LIST \
@@ -73,7 +73,7 @@
 #    define  P24G_INDICATION_LED_INDEX 20
 
 /* Reinit LED driver on tranport changed */
-#        define REINIT_LED_DRIVER 1
+#        define LED_DRIVER_REINIT_ON_TRANSPORT_CHANGE 1
 #    endif
 
 /* Keep USB connection in blueooth mode */

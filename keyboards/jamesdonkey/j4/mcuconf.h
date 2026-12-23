@@ -23,3 +23,16 @@
 
 #undef WB32_SPI_USE_QSPI
 #define WB32_SPI_USE_QSPI TRUE
+
+/* Enable LSI */
+#undef WB32_LSI_ENABLED
+#define WB32_LSI_ENABLED TRUE
+
+/* RTC driver system settings. */
+#define WB32_RTCSEL WB32_RTCSEL_HSEDIV
+#define WB32_RTCLP_SEL WB32_RTCSEL_LSI
+#define WB32_RTCAlarm_IRQ_PRIORITY 14
+#define WB32_RTC_IRQ_PRIORITY 15
+
+/* Enable EXTI */
+#define WB32_EXTI_REQUIRED
