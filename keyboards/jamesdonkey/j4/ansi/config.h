@@ -1,11 +1,10 @@
 
 #ifdef RGB_MATRIX_ENABLE
 /* RGB Matrix driver configuration */
-#    define DRIVER_COUNT 2
-#    define DRIVER_CS_PINS \
+#    define SNLED27351_SELECT_PINS \
         { C13, A15 }
 #    define RGB_MATRIX_LED_COUNT 87
-#    define SNLED23751_SPI_DIVISOR 16
+#    define SNLED27351_SPI_DIVISOR 16
 #    define LED_DRIVER_SHUTDOWN_PIN B7
 
 /* Set LED driver current */

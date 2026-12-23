@@ -35,7 +35,7 @@
 
 #ifdef LK_WIRELESS_ENABLE
 /* Hardware configuration */
-#    define P2P4_MODE_SELECT_PIN B14
+#    define P24G_MODE_SELECT_PIN B14
 #    define BT_MODE_SELECT_PIN B15
 
 #    define LKBT51_RESET_PIN C4

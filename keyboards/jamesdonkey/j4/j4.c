@@ -17,6 +17,7 @@
 #include "quantum.h"
 #include "keychron_task.h"
 #include "keychron_common.h"
+#include "backlit_indicator.h"
 #ifdef FACTORY_TEST_ENABLE
 #    include "factory_test.h"
 #endif
@@ -94,6 +95,6 @@ void keychron_task_kb(void) {
 
 #ifdef LK_WIRELESS_ENABLE
 bool lpm_is_kb_idle(void) {
-    return power_on_indicator_timer == 0 && !factory_reset_indicating();
+    return power_on_indicator_timer == 0 && !backlight_indicator_is_active();
 }
 #endif

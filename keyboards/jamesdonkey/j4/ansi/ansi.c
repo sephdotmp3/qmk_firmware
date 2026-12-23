@@ -151,4 +151,8 @@ led_config_t g_led_config = {
         1, 1, 1,          1,          1, 1, 1, 1, 1, 1, 1
     }
 };
+
+HSV default_per_key_led[RGB_MATRIX_LED_COUNT] = {0};
+uint8_t default_region[RGB_MATRIX_LED_COUNT] = {0};
+
 #endif
