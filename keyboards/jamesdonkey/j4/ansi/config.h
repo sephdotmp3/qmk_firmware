@@ -5,7 +5,7 @@
         { C13, A15 }
 #    define RGB_MATRIX_LED_COUNT 87
 #    define SNLED27351_SPI_DIVISOR 16
-#    define LED_DRIVER_SHUTDOWN_PIN B7
+#    define SNLED27351_SDB_PIN B7
 
 /* Set LED driver current */
 #    define SNLED27351_CURRENT_TUNE \
