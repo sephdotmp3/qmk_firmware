@@ -128,6 +128,8 @@ void kc_raw_hid_send(uint8_t src, uint8_t *data, uint8_t len) {
 #    endif
 }
 
+extern bool openrgb_raw_hid_receive(uint8_t src, uint8_t *data, uint8_t length);
+
 bool kc_raw_hid_rx(uint8_t src, uint8_t *data, uint8_t length) {
 #    if defined(ANANLOG_MATRIX) && defined(VIA_ENABLE)
     if (src == RAW_HID_SRC_USB && data[0] == id_get_keyboard_value && data[1] == id_switch_matrix_state) {
@@ -264,7 +266,7 @@ bool kc_raw_hid_rx(uint8_t src, uint8_t *data, uint8_t length) {
 
 #    endif
         default:
-            return false;
+            return openrgb_raw_hid_receive(src, data, length);
     }
 
     kc_raw_hid_send(src, data, length);
